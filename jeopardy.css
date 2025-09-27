@@ -1,0 +1,31 @@
+#jeopardy {
+  border-collapse: collapse;
+  margin: 20px auto;
+  text-align: center;
+}
+
+#jeopardy th,
+#jeopardy td {
+  border: 2px solid black;
+  padding: 20px;
+  width: 150px;
+  height: 100px;
+}
+
+.category {
+  background-color: #0120cb;
+  color: white;
+  font-weight: bold;
+  font-size: 1.5cm;
+}
+
+.question {
+  background-color: #011ba9;
+  color: #ffe817;
+  font-size: 2cm;
+  cursor: pointer;
+}
+
+.question:hover {
+  background-color: #000080;
+}
